@@ -1,0 +1,515 @@
+/* Reset básico */
+
+/* aqui utilizo un selector basico universal   (*) para establecer estilos Globales a la pagina 
+tengo entendido que tambien selescciona elementos individualmente  */
+
+
+ *{ 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background: #ffffff72;
+  color: #333;
+
+}
+
+.menu-principal ul {
+list-style: none;
+display:flex;         /* aqui centro los elementos */
+justify-content: space-between;
+padding: 6px;
+border-radius: 1px;
+background-color: #03033dbf;
+
+}
+.menu-principal a  {
+                         
+    padding: 20px;      /* Espacio interno alrededor del texto */
+    text-decoration: none;   /* Quita el subrayado de los enlaces */
+    color: rgb(238, 238, 239); /* Color del texto */
+    font-family: Arial, sans-serif; 
+    transition: background-color 0.3s;   /* Animación suave al pasar el ratón */
+}
+.menu-principal a:hover {
+    background-color: #53a0d063; /* Color de fondo diferente al pasar el ratón */
+    color: #ffd700;            /* Un color de texto diferente para resaltar */
+    border-radius: 4px;
+    padding:6px;
+}
+
+.btn-volver {
+  display: flex;
+  justify-content: flex-end;
+  padding: 5px;
+  border-radius: 12px;
+  background-color: #03033dbf;
+  color: rgb(238, 232, 232);
+  text-decoration: none;
+}
+
+/* Foto portada + bton */
+
+.hero {
+  display: flex; /* ocupa todo */
+  justify-content: center;
+  align-items: center;/* texto al centro */
+  height:45vh ;/* medida de foto fondo */
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(1, 9, 44, 0.683)),
+              url("/foto/cabezera\ foto.jpg") center/cover no-repeat;
+  color: #ffffff;
+  text-align:right; /* alineación a la derecha */
+  padding: 0 px;
+  border-radius:8px;
+  border-style:groove ;
+  box-shadow: 0 25px 20px rgba(0,0,0,3.);
+  border-radius: 200px 0px;
+
+}
+/* Imagen de perfil  circulo*/
+.hero-content {
+  display:flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 1000px;
+  width: 100%;
+}
+
+/* Imagen de perfil  circulo*/
+.hero-image img {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #00c3ff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  transition: 0.3s;
+}
+
+.hero-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Texto */
+.hero-text h1 {
+  font-size: 2.5rem;
+}
+
+.hero-text h1 span {
+  color: #0fc4fb;
+  
+}
+
+.hero-text p {
+  margin: 15px 0;
+  font-size: 20px;
+  color:white;
+}
+
+/* boton cabecera para llevar a whatsapp*/
+
+.hero-text .btn {
+  display: inline-block;
+  background: #1076c9;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+/* cambio de color boton cabecera para llevar a whatsapp*/
+
+.hero-text .btn:hover {
+  background: #0f7290;
+  transform: scale(1.05);
+}
+
+
+
+/* Responsive encontrado en internet no se si aplique en su funsion */
+
+
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+}
+
+
+
+/* Responsive cabezera */
+
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
+
+
+
+/* Sección Sobre mí */
+.about {
+  background: #fff;
+  padding: 5px 20px;
+  text-align: center;
+  border-radius: 30;
+  border-color: #00c3ff;
+}
+
+.about h2 {
+  font-size: 2rem;
+  color: #00c3ff;
+  margin-bottom: 20px;
+}
+
+.about-text {
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+
+/* HABILIDADES SKILLS*/
+
+.skills-section {
+  padding: 60px 10px;
+  background:linear-gradient(135deg, #04c3fd, #022e44);
+  text-align: center;
+  border-style: inset ;
+  border-radius: 900px 0px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.8);
+
+}
+
+.skills-section h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #f8f8f8;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.skill {
+  background: #2b7890;
+  color: #fff;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+}
+
+.skill:hover {
+  background: #4abfe3;
+  transform: translateY(-5px) scale(1.05);
+}
+
+
+ /*Responsive sobre mi*/
+
+@media (max-width: 768px) {
+  .about h2 {
+    font-size: 1.5rem;
+  }
+  .about-text {
+    font-size: 1rem;
+  }
+  .skill {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+  }
+}
+
+
+/* Sección Portafolio  MIS DESARROLLOS*/
+
+
+.portfolio {
+  background:linear-gradient(135deg, #04c3fd, #022e44);
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 25px 20px rgba(0,0,0,3.10);
+  border-radius: 70px 15px;
+}
+
+.portfolio h2 {
+  font-size: 2rem;
+  color: #0a0a0a;
+  margin-bottom: 10px;
+  text-shadow: #000000;
+}
+
+.portfolio-text {
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  font-size: 1.1rem;
+  color: #f4f2f2;
+}
+
+/* Grid de elementos en cudricula */
+.projects {
+  display: grid;    /* maneja columnas y filas al tiempo */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));  /* medidadas de las cajas*/
+  gap: 12px; /* espacio entre cajas  */
+}
+
+.project-card {
+  background: #d1d1d1;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+  transition: 0.3s;    /* efecto caja transición  */
+}
+
+.project-card:hover {   /* efecto caja transición movimiento*/
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.project-card img {
+width: 100%;
+object-fit: cover; /* mantiene el aspecto de las imagenes*/
+box-shadow: 0 6px 15px rgba(0,0,0,0.40);
+}
+
+.img{
+width: 35%;
+height: 30px;
+border-radius: 15px;
+}
+
+
+.project-info {          /* medida de infomacion del proyecto*/
+  padding: 10px;
+}
+
+.project-info h3 {    /* titulo del proyecto*/
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.project-info p { /* parrafo informacion de proyecto*/
+  font-size: 1rem;
+  color: #1d1c1c;
+  margin-bottom: 25px;
+}
+
+.project-info .btn {  /* boton para ver proyecto*/
+  font-size:20px;;
+  text-decoration: none;
+  padding-bottom: 20 px;
+  color:rgb(223, 37, 37);
+  justify-content: flex-end;
+
+  
+  
+}
+/* Calendario de actividades Tabla estilo fuera de la tabla */
+
+.calendario {
+    display: flex;
+    /* Define la dirección de los elementos como columna para que se apilen (h3 encima de la tabla) */
+    flex-direction: column; 
+    /* Centra los elementos a lo largo del eje principal (de arriba a abajo) */
+    align-items: center;   
+    background-color: #304e77; 
+    border-radius: 3000px 200px 3000px;
+    
+     
+}
+
+ Table{
+    
+  text-align: center;
+  background: #0686c6f7;
+  border-style: dotted;
+  border-radius: 17px;
+  
+ }
+ 
+
+  h1{   /* Titulo Tabla estilo fuera de la tabla */
+    text-align: center;
+     color: white;
+  }
+  
+  
+  th, td {     
+    
+    /* estilo dendro de la tabla */
+  
+    border: 2px solid #d2cdcd;
+    padding: 10px;
+    text-align: center;
+    border-radius: 3px;
+    
+  }
+  
+  th {
+    background-color: #c8b7b7;
+  }
+
+
+
+
+/* Sección Contacto */
+
+
+.contact {
+  background: #19a6c6;
+  padding: 80px 20px;
+  text-align: center;
+  box-shadow: 0 25px 20px rgba(0,0,0,3.40);
+  border-radius: 0px 520px;
+}
+
+.contact h2 {
+  font-size: 2rem;
+  color: #252626;
+  margin-bottom: 10px;
+}
+
+.contact-text {
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border: 1px solid #16677f;
+}
+
+.contact-form button {
+  align-self: center;
+  background: #2348c2;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* Footer */
+
+
+.footer {
+  background: linear-gradient(135deg, #04c3fd, #022e44);
+  color: #0d0d0d;
+  text-align:center;
+  padding: 50px 20px 30px 20px;
+  position: relative;
+  overflow: hidden;
+ border-radius: 130px 30px 120px;
+ box-shadow: 0 25px 20px rgba(0,0,0,3.40);
+
+}
+
+
+.footer h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.social-links {
+  margin: 25px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-links a {
+  color: #fff;
+  font-size: 1.8rem;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  transform: scale(1.2) rotate(10deg);
+  color: #ffeb3b;
+}
+
+.copy {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Partículas animadas en el footer */
+
+
+.footer .particle {
+  position: absolute;
+  bottom: 0;
+  width: 8px;
+  height: 8px;
+  background: rgb(250, 248, 248);
+  border-radius: 50%;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-120px); opacity: 0; }
+}
